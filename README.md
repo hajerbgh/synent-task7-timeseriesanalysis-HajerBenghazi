@@ -95,3 +95,34 @@ Analyze time-based trends in **Amazon (AMZN)** stock price data to identify:
 ---
 
 ## 📁 Repository Structure
+📁 synent-task7-timeseriesanalysis-HajerBenghazi/
+├── 📄 README.md
+├── 📓 time_series_analysis.ipynb
+├── 📄 requirements.txt
+├── 📄 AMZN.csv
+└── 📁 visualizations/
+├── closing_price.png
+├── moving_averages.png
+├── daily_returns.png
+├── decomposition.png
+├── seasonality_boxplot.png
+└── volatility.png
+
+
+
+---
+
+## 🚀 How to Run
+
+```bash
+# Clone the repository
+git clone https://github.com/hajerbgh/synent-task7-timeseriesanalysis-HajerBenghazi.git
+
+# Navigate to the directory
+cd synent-task7-timeseriesanalysis-HajerBenghazi
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Open Jupyter Notebook
+jupyter notebook time_series_analysis.ipynb
